@@ -5,47 +5,51 @@
   "name": "Amazfit black",
   "slug": "Amazfit_black",
   "version": "1.0.0",
-  "publishedAt": "2026-11-12T16:55:47.436Z",
+  "publishedAt": "2026-11-28T18:37:15.515Z",
   "files": {
     "Amazfit_black.zpk": {
-      "sha256": "1704c380bacecbddfa95cbb58f5c70e1d901f290842c18adbb60bc74e94add84",
-      "size": 489283
+      "sha256": "37d938ea267ab2a43c998f6da8ba34b57aa5ec60cc710f8229fae84632773503",
+      "size": 195745
     },
     "device.zip": {
-      "sha256": "f40755d42a83a34db67eb3b533e162b0c21dbebcf85cc5ae30442755d155cf82",
-      "size": 489267
+      "sha256": "1a7ce4821e67284971dd7839cf4a8147311dda98068e6e861b2fcd53d891c283",
+      "size": 208850
     },
     "project.zip": {
-      "sha256": "fc1af2a3056f995db390d4586708820293704b802818a35460ab497b81a3f87a",
-      "size": 2012745
+      "sha256": "8264ced8ba921a63cf7f2454db56b9b374a24d8f51cc9cc960796f9dcfe24fee",
+      "size": 742260
     },
     "Amazfit_black.watchface.json": {
-      "sha256": "89f2bd86b6c95b966bd2a2958401147cb29af8d5c7918b343d7a99275ab3eedd",
-      "size": 6208895
+      "sha256": "7bb7b6d53c12b10bd21771d16b5547f3e919f1f12a270bece47508a8370bc7ea",
+      "size": 3439811
     },
     "Amazfit_black-watch.png": {
-      "sha256": "0f0056e952f8a66aa50039575b689aec3396726d730f7b761aa25f72e4a60943",
-      "size": 855991
+      "sha256": "abd04b77ae2329cc44beaff8e23be4da038e87c75411266f949c2f0bedbcea8c",
+      "size": 389524
     },
     "Amazfit_black-watch-200.png": {
-      "sha256": "dcf5dde7f806d6aa7fdca5328efbc90661a380683b1d209ee557566d128578d5",
-      "size": 52578
+      "sha256": "83bf0c5295672ee47efbe62d4314c8d550e0894739abb68bb7553b6ac6714842",
+      "size": 31820
     },
     "Amazfit_black-night.png": {
-      "sha256": "60c87ce374125c63dadb604ee6bfd73fedd45207d6eee81a240893f14619ab8d",
-      "size": 855473
+      "sha256": "3681b5ca76f0498e1232c17db946316afbab75c22591ee6251013df592955aff",
+      "size": 849632
     },
     "Amazfit_black-aod.png": {
-      "sha256": "a049f6a2dd2d5c2cfa1fd51e3a2eb873d68265d15f27475171881b48ca786f35",
-      "size": 312741
+      "sha256": "f1ecbd38eeab1dfc5afe51f055329f0e2fb18dbb13ac12c7599b03ef35c17572",
+      "size": 313139
     },
     "Amazfit_black-tap-zones.png": {
-      "sha256": "5ec772433b6ff7978504c483e5d75b24d7133420085182bcfa567da2571e88f5",
-      "size": 1483147
+      "sha256": "0e1625df16633162ecb8447887689d8d3d1998cc60c6db4e899a967e298d386b",
+      "size": 1123635
+    },
+    "Amazfit_black-watch.gif": {
+      "sha256": "3edf4596f389ec957451d4e47b04c016c4cc03a92d12a0422e1b8f858b5209d9",
+      "size": 759858
     },
     "Amazfit_black-watch-qr.png": {
-      "sha256": "9e28f634a4bdf6dc9ea2f7f4687bdfd83c3e3373c7810af1e5c9d19ff1ac93d6",
-      "size": 1709178
+      "sha256": "271dab9db912dc851a88d883e140276c2ba5fbee649120c88dea9b37700b5b7b",
+      "size": 1347009
     }
   }
 }
