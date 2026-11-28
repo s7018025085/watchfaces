@@ -5,47 +5,47 @@
   "name": "Almaty",
   "slug": "Almaty",
   "version": "1.0.0",
-  "publishedAt": "2026-11-21T16:41:05.569Z",
+  "publishedAt": "2026-11-28T18:34:36.352Z",
   "files": {
     "Almaty.zpk": {
-      "sha256": "8264baf9a8977354326fda441d8c2547e4571a67396c46195e63c36cd384a084",
-      "size": 315382
+      "sha256": "00a0ef6c8b72d5fa87207aad6ed3455eab5ccb254df31f19517241c96545c5b7",
+      "size": 312534
     },
     "device.zip": {
-      "sha256": "f5a2f3225d6ca9577a7132d1c37e0bcedc07b89bb94bcf02c381c47decbea1a1",
-      "size": 331479
+      "sha256": "06cb4941109b3f0798086713d1942bd3a8503aeaf5688012611b8dffd50a9cab",
+      "size": 328919
     },
     "project.zip": {
-      "sha256": "6534850a46aa5691324d7f98cdad12e93ae0d299e99fd1b0f2ce6392061cd8e0",
-      "size": 1850864
+      "sha256": "225958bdfe91b3d0c900fa0dfdf629bf9b4e2030431360b0e762f29e8220e889",
+      "size": 1845120
     },
     "Almaty.watchface.json": {
-      "sha256": "6d8cab6b656f07444868351cebe2e8d8adfdada01dbe6fa8be37df456abfc02b",
-      "size": 3335983
+      "sha256": "49b3d005929afa4115cb1c1bd38b703b47ff76e67dca135f9e252fce6e465c69",
+      "size": 3359163
     },
     "Almaty-watch.png": {
-      "sha256": "af5e3446f08c8c54b63d18fefefb5ef63e68e0c35da156f55b671647b99af7ee",
-      "size": 962001
+      "sha256": "0fbaa89c3358436abc125e0999ba71348951dc1890559440ff0136634d16188b",
+      "size": 957853
     },
     "Almaty-watch-200.png": {
-      "sha256": "97d02c9f238bc8e2a4d42261f41593d260c98d28ac8acbda2a60e56b83b69ce8",
-      "size": 59482
+      "sha256": "e3abc5c2c17a90d71b036469a1fe36f07fda6e33ed15d0e2af0276189270e0a3",
+      "size": 59365
     },
     "Almaty-night.png": {
-      "sha256": "4bf625d249587b9569401420f25e54d190f14d0ec0f0e5c86edcb140342c326a",
-      "size": 960864
+      "sha256": "dec09e7296f5cbe1db8e53fb09a984951ceca4efbeb99d75aaac060e4d283a1a",
+      "size": 957191
     },
     "Almaty-aod.png": {
-      "sha256": "15c0463b22e89a34adcecbbcd0ac466d80d64ce490318c6668c7a5daba164816",
-      "size": 309201
+      "sha256": "7e557a7c08238ff1ef04b0a3126ece2c7e3b0103834435c8cf0046d567606610",
+      "size": 309688
     },
     "Almaty-tap-zones.png": {
-      "sha256": "3dc6bbca399a90849362fb2f3dd9397b79ccd6e417b1d964357c3b37459664cb",
-      "size": 1606747
+      "sha256": "bdb445dcd10d0f16caf9ef449a4ea5601d4d248e996ac52c7952799606797360",
+      "size": 1694616
     },
     "Almaty-watch-qr.png": {
-      "sha256": "b5ca1f00150ec475c8ac6a701832974c8fa78713b9433b84a55285b9ff2d7686",
-      "size": 1836252
+      "sha256": "b0b9bc720c427bc1f331eadc65bd8a5d79675cad27264938ef271acdfa6dc8ed",
+      "size": 1949718
     }
   }
 }
