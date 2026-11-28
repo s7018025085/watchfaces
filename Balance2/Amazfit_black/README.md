@@ -19,7 +19,7 @@
 ![Зоны нажатия](Amazfit_black-tap-zones.png)
 
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-11-28T18:37:15.515Z
+- **Опубликовано:** 2026-11-28T18:39:38.982Z
 - **Установочный пакет:** [Amazfit_black.zpk](https://raw.githubusercontent.com/s7018025085/watchfaces/main/Balance2/Amazfit_black/Amazfit_black.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/s7018025085/watchfaces/main/Balance2/Amazfit_black/Amazfit_black.zpk`
 
