@@ -1,0 +1,55 @@
+{
+  "generator": "AmazFace",
+  "schema": 1,
+  "appId": "6281965",
+  "name": "Amazfit black test",
+  "slug": "Amazfit_black_test",
+  "version": "1.0.0",
+  "publishedAt": "2026-11-28T18:26:48.746Z",
+  "files": {
+    "Amazfit_black_test.zpk": {
+      "sha256": "722db22ff4f51d6503c9a71e56cf00c4b77a23cf6113c903872ecc14c283e207",
+      "size": 196262
+    },
+    "device.zip": {
+      "sha256": "fd857bf6854cc5e714033245484c4b53d98c1aadad07ec34d79109719d9d4100",
+      "size": 209607
+    },
+    "project.zip": {
+      "sha256": "e0a99eb38139083866d50a06a6e687ef48ffe34fcf47df2cb734862797550c16",
+      "size": 740424
+    },
+    "Amazfit_black_test.watchface.json": {
+      "sha256": "87383e00e71b2fc66723f32a5e642bf319c05870a618bbd5a60d7166633a7022",
+      "size": 3440188
+    },
+    "Amazfit_black_test-watch.png": {
+      "sha256": "c1d9ae58e52d181189db3d04b90d6e944711ace45cb5f990073afef463673c00",
+      "size": 388689
+    },
+    "Amazfit_black_test-watch-200.png": {
+      "sha256": "0b47b0276f6788efbe7e34994b66290985f710cca9c4dbec12172d139f923d04",
+      "size": 31691
+    },
+    "Amazfit_black_test-night.png": {
+      "sha256": "3ad810c3fcf920357407f85725b60d02b18cc3c042dd348c94d32d9cab99b130",
+      "size": 850031
+    },
+    "Amazfit_black_test-aod.png": {
+      "sha256": "f1ecbd38eeab1dfc5afe51f055329f0e2fb18dbb13ac12c7599b03ef35c17572",
+      "size": 313139
+    },
+    "Amazfit_black_test-tap-zones.png": {
+      "sha256": "224812d0048dd4efaae92ee3bc5e95ab77c4465a76778a9a452e5b3db951a0b4",
+      "size": 1123299
+    },
+    "Amazfit_black_test-watch.gif": {
+      "sha256": "b5d7e7934826588a3433fd5af1a7a0dac3cb85a8e10bde510586f5590aacbd28",
+      "size": 752147
+    },
+    "Amazfit_black_test-watch-qr.png": {
+      "sha256": "a15bc7ae74fc510b0d38641588effc5da3d5912b56c8960684420f3740a17dcf",
+      "size": 1324213
+    }
+  }
+}
