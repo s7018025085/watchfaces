@@ -2,6 +2,8 @@
 
 Циферблат для Amazfit Balance 2 (Zepp OS), создан в редакторе AmazFace.
 
+![Анимация циферблата](Amazfit_black-watch.gif)
+
 ![Часы с циферблатом и QR-кодом для установки](Amazfit_black-watch-qr.png)
 
 ## Превью циферблата
@@ -17,7 +19,7 @@
 ![Зоны нажатия](Amazfit_black-tap-zones.png)
 
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-11-12T16:55:47.436Z
+- **Опубликовано:** 2026-11-28T18:37:15.515Z
 - **Установочный пакет:** [Amazfit_black.zpk](https://raw.githubusercontent.com/s7018025085/watchfaces/main/Balance2/Amazfit_black/Amazfit_black.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/s7018025085/watchfaces/main/Balance2/Amazfit_black/Amazfit_black.zpk`
 
@@ -38,5 +40,6 @@
 - `Amazfit_black-watch-200.png` — уменьшенный дневной мокап высотой 200 px
 - `Amazfit_black-watch-qr.png` — мокап часов с циферблатом и QR-кодом
 - `Amazfit_black-tap-zones.png` — карта зон нажатия: что открывается по тапу
+- `Amazfit_black-watch.gif` — анимированное превью циферблата (GIF)
 - `Amazfit_black.watchface.json` — исходник циферблата для редактора AmazFace («Открыть»)
 - `amazface-publish.json` — служебный файл AmazFace: защищает папку от случайной перезаписи другим проектом
