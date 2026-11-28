@@ -17,7 +17,7 @@
 ![Зоны нажатия](Almaty-tap-zones.png)
 
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-11-21T16:41:05.569Z
+- **Опубликовано:** 2026-11-28T18:34:36.352Z
 - **Установочный пакет:** [Almaty.zpk](https://raw.githubusercontent.com/s7018025085/watchfaces/main/Balance2/Almaty/Almaty.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/s7018025085/watchfaces/main/Balance2/Almaty/Almaty.zpk`
 
