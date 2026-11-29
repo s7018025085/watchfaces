@@ -1,0 +1,55 @@
+{
+  "generator": "AmazFace",
+  "schema": 1,
+  "appId": "1939028",
+  "name": "Легенды",
+  "slug": "Legendy",
+  "version": "1.0.0",
+  "publishedAt": "2026-11-29T11:27:15.349Z",
+  "files": {
+    "Legendy.zpk": {
+      "sha256": "12bc9029e3d9b886f4ee1c9ce4bbc13bbf00ffaa880befd57e66d3388fc0d454",
+      "size": 1589643
+    },
+    "device.zip": {
+      "sha256": "0c10518160fad605e5fe2774af84f6e47c6c9c669f2790d6ed6e5d88ee13756f",
+      "size": 1591972
+    },
+    "project.zip": {
+      "sha256": "f3795644901bc3ed2818c0f28635b473cce6e4d3df070e09445858e39258cad1",
+      "size": 4971975
+    },
+    "Legendy.watchface.json": {
+      "sha256": "78b9e4c3bde4c95ffb95d8b60dc9eca53368455c16955d1a17aa0fb4ab78b205",
+      "size": 4184559
+    },
+    "Legendy-watch.png": {
+      "sha256": "846c2b269f6936613daeeba07e092d540eb2adcc73add805746725e1534b1e57",
+      "size": 831581
+    },
+    "Legendy-watch-200.png": {
+      "sha256": "54e1a26ccae1a9317094c1372bfc88197a145172934e4bda993db8fb706160a9",
+      "size": 51610
+    },
+    "Legendy-night.png": {
+      "sha256": "5d68daa9c4dbd0dc7f439b8ede15fc3cdb11d7457b2c7b4135854a488e0cd5cf",
+      "size": 831282
+    },
+    "Legendy-aod.png": {
+      "sha256": "f4a73a3fbb6f8289ddb427081dd6720690e96634fb1f4b1eef47ebfc69366eab",
+      "size": 293398
+    },
+    "Legendy-tap-zones.png": {
+      "sha256": "1fd0a61e7f31e865dc515af751c95c5f2cc894899643ce651fa4b5243d239525",
+      "size": 1548979
+    },
+    "Legendy-watch.gif": {
+      "sha256": "a015f5f522fcb0136201846528065c591de964cfa911995ed6aa5203d7f65146",
+      "size": 1880093
+    },
+    "Legendy-watch-qr.png": {
+      "sha256": "6868d84dcde4d750739ed42b60bacc7beaf382eb24dffbf2323542bc6e862d32",
+      "size": 1797294
+    }
+  }
+}
