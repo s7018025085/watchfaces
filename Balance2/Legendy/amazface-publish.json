@@ -5,31 +5,31 @@
   "name": "Легенды",
   "slug": "Legendy",
   "version": "1.0.0",
-  "publishedAt": "2026-11-29T12:44:11.108Z",
+  "publishedAt": "2026-11-29T13:14:58.245Z",
   "files": {
     "Legendy.zpk": {
-      "sha256": "90294bad229970739021fe00042db4b75db34bc955b822b334bdd6a05ae0586b",
-      "size": 1589896
+      "sha256": "64c191d5bc2e1b8eef31adf587452becbc7043940081b82e762724e6a7af8432",
+      "size": 1643592
     },
     "device.zip": {
-      "sha256": "05f367cd6e22b573dd45d269992790f7782bb800d9fe10cae906f452fa8327cd",
-      "size": 1592238
+      "sha256": "8ba8db1edc7086cb902c8f4a95367aeaa3d95c133ed1bb072ba68bd7ca5c8d7e",
+      "size": 1653308
     },
     "project.zip": {
-      "sha256": "618047be4e9b54af101804b686bc15026a13f952d9b3260d91646779da4b4bc7",
-      "size": 4974039
+      "sha256": "bb456ddfbf6327b4d04a0a6f3d25e8cb5b2fa475db83ed3a8c9ee6aa2db69e60",
+      "size": 5100689
     },
     "Legendy.watchface.json": {
-      "sha256": "712f26e9ac2fb0159a001a7c7130eba74056bbdf043169b037f4e3cc447eea27",
-      "size": 4184555
+      "sha256": "bfe7730804ba4d8557cadf1206a999b9363d40ae273245bdba245f211ff603d8",
+      "size": 4194951
     },
     "Legendy-watch.png": {
-      "sha256": "846c2b269f6936613daeeba07e092d540eb2adcc73add805746725e1534b1e57",
-      "size": 831581
+      "sha256": "db0347338eb4cc2fd7ef1923e86b22cce45cd32610f9befb5aa936eefe8d42fb",
+      "size": 836229
     },
     "Legendy-watch-200.png": {
-      "sha256": "54e1a26ccae1a9317094c1372bfc88197a145172934e4bda993db8fb706160a9",
-      "size": 51610
+      "sha256": "c1f61356bd738083b34f4c2fec903f8a7796e7029edccedcf2d74a3473e75d00",
+      "size": 52030
     },
     "Legendy-night.png": {
       "sha256": "5d68daa9c4dbd0dc7f439b8ede15fc3cdb11d7457b2c7b4135854a488e0cd5cf",
@@ -40,16 +40,16 @@
       "size": 293398
     },
     "Legendy-tap-zones.png": {
-      "sha256": "1fd0a61e7f31e865dc515af751c95c5f2cc894899643ce651fa4b5243d239525",
-      "size": 1548979
+      "sha256": "3b872e8018b46381f42550d03d4ab335c061c989027cce095b81435cf3359207",
+      "size": 1553773
     },
     "Legendy-watch.gif": {
-      "sha256": "a015f5f522fcb0136201846528065c591de964cfa911995ed6aa5203d7f65146",
-      "size": 1880093
+      "sha256": "1258c31075b5b58834e838a116d8c1fcf18eb4c990a3da195d37ec0940bb7232",
+      "size": 1886763
     },
     "Legendy-watch-qr.png": {
-      "sha256": "6868d84dcde4d750739ed42b60bacc7beaf382eb24dffbf2323542bc6e862d32",
-      "size": 1797294
+      "sha256": "da6d35eb5bfd624092d73a4f4fbe1ed06bebe18f3e22dad19a4a1c7c11ba85a7",
+      "size": 1802872
     }
   }
 }
