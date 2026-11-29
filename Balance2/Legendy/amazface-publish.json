@@ -5,23 +5,23 @@
   "name": "Легенды",
   "slug": "Legendy",
   "version": "1.0.0",
-  "publishedAt": "2026-11-29T13:48:57.930Z",
+  "publishedAt": "2026-11-29T14:02:20.829Z",
   "files": {
     "Legendy.zpk": {
-      "sha256": "275052d8c43bf0092cee87e3496df03c2165b595c4160aba7ecc1e3d73662c56",
-      "size": 1650734
+      "sha256": "9a75b30bfb1f54e91cb7e44d76638086178b5229d361d5efb67f0407eaca359f",
+      "size": 1643573
     },
     "device.zip": {
-      "sha256": "e382c1a0314578aa851980a9b4cadc174ffab83d9406c39c4f1e859399b0a5bc",
-      "size": 1660045
+      "sha256": "14ded34c965dd99c6ab22019f7061e42e0087b453a701cf1677444ccdec7ddfd",
+      "size": 1653003
     },
     "project.zip": {
-      "sha256": "57e5ea59789e160b34f655ba68fa857b42885368a176becb48e0f600ff669739",
-      "size": 5113177
+      "sha256": "690b70aa0d88e67750accb76346ef3fe8047e2313dd27f31b0816c3c4632cba9",
+      "size": 5092098
     },
     "Legendy.watchface.json": {
-      "sha256": "bfe7730804ba4d8557cadf1206a999b9363d40ae273245bdba245f211ff603d8",
-      "size": 4194951
+      "sha256": "20937b0336e180de50842cae43fa9938f18af3146930a07b817682cc7a0b17b7",
+      "size": 4199179
     },
     "Legendy-watch.png": {
       "sha256": "db0347338eb4cc2fd7ef1923e86b22cce45cd32610f9befb5aa936eefe8d42fb",
@@ -32,8 +32,8 @@
       "size": 52030
     },
     "Legendy-night.png": {
-      "sha256": "5d68daa9c4dbd0dc7f439b8ede15fc3cdb11d7457b2c7b4135854a488e0cd5cf",
-      "size": 831282
+      "sha256": "85cf34dfdb17b3a7892976f7e8ec9d9a4205d6cf357865791e75b156870e2899",
+      "size": 835784
     },
     "Legendy-aod.png": {
       "sha256": "f4a73a3fbb6f8289ddb427081dd6720690e96634fb1f4b1eef47ebfc69366eab",
@@ -44,8 +44,8 @@
       "size": 1553773
     },
     "Legendy-watch.gif": {
-      "sha256": "750bd144d23ce07cbeedbee2cde0d4cfc566261e1e4fe6af8062d0b04f4f0f3b",
-      "size": 2046957
+      "sha256": "820dab6292b0acc7cbe207b9c8ed55f0470bcd986f24a3f5160e5ff39ce01dd9",
+      "size": 632346
     },
     "Legendy-watch-qr.png": {
       "sha256": "da6d35eb5bfd624092d73a4f4fbe1ed06bebe18f3e22dad19a4a1c7c11ba85a7",
