@@ -5,23 +5,23 @@
   "name": "Легенды",
   "slug": "Legendy",
   "version": "1.0.0",
-  "publishedAt": "2026-11-29T11:27:15.349Z",
+  "publishedAt": "2026-11-29T11:51:17.590Z",
   "files": {
     "Legendy.zpk": {
-      "sha256": "12bc9029e3d9b886f4ee1c9ce4bbc13bbf00ffaa880befd57e66d3388fc0d454",
+      "sha256": "5f37dcf0feaa5ae19ed511621b906a95ae041fd17be00a8f191c58fc28f859a7",
       "size": 1589643
     },
     "device.zip": {
-      "sha256": "0c10518160fad605e5fe2774af84f6e47c6c9c669f2790d6ed6e5d88ee13756f",
+      "sha256": "2d4eb23aeb578ac66425b090ad9beaf68619b86ed6db0b78f1c39df8949f4d9b",
       "size": 1591972
     },
     "project.zip": {
-      "sha256": "f3795644901bc3ed2818c0f28635b473cce6e4d3df070e09445858e39258cad1",
+      "sha256": "85eff050b9afd719e580439d06fc306d52911124a5f887e1b94c21eaebdc3420",
       "size": 4971975
     },
     "Legendy.watchface.json": {
-      "sha256": "78b9e4c3bde4c95ffb95d8b60dc9eca53368455c16955d1a17aa0fb4ab78b205",
-      "size": 4184559
+      "sha256": "712f26e9ac2fb0159a001a7c7130eba74056bbdf043169b037f4e3cc447eea27",
+      "size": 4184555
     },
     "Legendy-watch.png": {
       "sha256": "846c2b269f6936613daeeba07e092d540eb2adcc73add805746725e1534b1e57",
