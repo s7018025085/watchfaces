@@ -19,7 +19,7 @@
 ![Зоны нажатия](Legendy-tap-zones.png)
 
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-11-29T13:48:57.930Z
+- **Опубликовано:** 2026-11-29T14:02:20.829Z
 - **Установочный пакет:** [Legendy.zpk](https://raw.githubusercontent.com/s7018025085/watchfaces/main/Balance2/Legendy/Legendy.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/s7018025085/watchfaces/main/Balance2/Legendy/Legendy.zpk`
 
