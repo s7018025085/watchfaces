@@ -5,19 +5,19 @@
   "name": "Легенды",
   "slug": "Legendy",
   "version": "1.0.0",
-  "publishedAt": "2026-11-29T13:14:58.245Z",
+  "publishedAt": "2026-11-29T13:39:54.559Z",
   "files": {
     "Legendy.zpk": {
-      "sha256": "64c191d5bc2e1b8eef31adf587452becbc7043940081b82e762724e6a7af8432",
-      "size": 1643592
+      "sha256": "ab949f772a2906888e2a94ee2f923cd0baae604eafd7591f8b6327468bd3bfad",
+      "size": 1650727
     },
     "device.zip": {
-      "sha256": "8ba8db1edc7086cb902c8f4a95367aeaa3d95c133ed1bb072ba68bd7ca5c8d7e",
-      "size": 1653308
+      "sha256": "f351c0769e6bdcf832c08b176a3f089793f55dec4f1eadce3fe1d009bfd3629b",
+      "size": 1660043
     },
     "project.zip": {
-      "sha256": "bb456ddfbf6327b4d04a0a6f3d25e8cb5b2fa475db83ed3a8c9ee6aa2db69e60",
-      "size": 5100689
+      "sha256": "102b54dd1c9dec404e0d25f0478921ac96af2754da49881c7920a797159ade67",
+      "size": 5113177
     },
     "Legendy.watchface.json": {
       "sha256": "bfe7730804ba4d8557cadf1206a999b9363d40ae273245bdba245f211ff603d8",
