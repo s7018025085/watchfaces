@@ -643,7 +643,7 @@
       "visible": true,
       "locked": false,
       "props": {
-        "start_mode": "LOAD",
+        "start_mode": "WAKE_RAISE",
         "play_on_load": true,
         "every_sec": 0,
         "idle": "FIRST",
@@ -1754,7 +1754,7 @@
           "visible": true,
           "locked": false,
           "props": {
-            "start_mode": "LOAD",
+            "start_mode": "WAKE_RAISE",
             "play_on_load": true,
             "every_sec": 0,
             "idle": "FIRST",
