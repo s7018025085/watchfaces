@@ -5,18 +5,18 @@
   "name": "Almaty hc",
   "slug": "Almaty_hc",
   "version": "1.0.0",
-  "publishedAt": "2026-12-01T16:17:09.001Z",
+  "publishedAt": "2026-12-01T16:19:12.268Z",
   "files": {
     "Almaty_hc.zpk": {
-      "sha256": "0ce15ce0d3ca5b01f1157401cdf45d50697b0eb4b6ce656b589333082ac26d09",
+      "sha256": "c675cb68095b445f93c5b7f9fb8ad4362aae645d63041b0ab8c8f1817ef570c0",
       "size": 347905
     },
     "device.zip": {
-      "sha256": "ee7b5fb6013581448cc24659b9b4a7742e3931237928e1628a8a4e5dc1c8b60d",
+      "sha256": "18488f13528f143ed1902c634841664c4fd67214ee1a1cf3bec956d810cd3543",
       "size": 414655
     },
     "project.zip": {
-      "sha256": "5cf99b63c77836ec9cdd5563a4e4d4d3f0974c901a2314ea164cab0d65e809fe",
+      "sha256": "805b688a4bf3641f19dd27cbc0fb3fccb33a1013768f6acdaa88fc12e064c72d",
       "size": 1994465
     },
     "Almaty_hc.watchface.json": {
