@@ -5,15 +5,15 @@
   "name": "Almaty hc",
   "slug": "Almaty_hc",
   "version": "1.0.0",
-  "publishedAt": "2026-12-01T16:19:12.268Z",
+  "publishedAt": "2026-12-01T16:20:34.535Z",
   "files": {
     "Almaty_hc.zpk": {
-      "sha256": "c675cb68095b445f93c5b7f9fb8ad4362aae645d63041b0ab8c8f1817ef570c0",
-      "size": 347905
+      "sha256": "6eebeb7bda7a3516a9b3a3029bd0ef11b4b773ebf0f97076a1d5bef2d84e78f8",
+      "size": 347909
     },
     "device.zip": {
-      "sha256": "18488f13528f143ed1902c634841664c4fd67214ee1a1cf3bec956d810cd3543",
-      "size": 414655
+      "sha256": "a6a0f998e41962dbbd3c69aceae907a87a25aaa33fbb954f3a8754ad924ddef5",
+      "size": 414656
     },
     "project.zip": {
       "sha256": "805b688a4bf3641f19dd27cbc0fb3fccb33a1013768f6acdaa88fc12e064c72d",
