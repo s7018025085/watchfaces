@@ -633,6 +633,8 @@
       "tapZones": []
     },
     {
+      "visible": true,
+      "locked": false,
       "id": "gif_anim_002",
       "defId": "gif_anim",
       "name": "GIF-анимация",
@@ -640,8 +642,6 @@
       "y": 240,
       "w": 280,
       "h": 40,
-      "visible": true,
-      "locked": false,
       "props": {
         "start_mode": "LOAD",
         "play_on_load": true,
@@ -686,7 +686,8 @@
         "seg_from": -1,
         "seg_to": -1,
         "baked_sig": "280|40|stretch|100|0|0"
-      }
+      },
+      "tapZones": []
     }
   ],
   "groups": [],
@@ -1744,6 +1745,8 @@
           "tapZones": []
         },
         {
+          "visible": true,
+          "locked": false,
           "id": "gif_anim_002",
           "defId": "gif_anim",
           "name": "GIF-анимация",
@@ -1751,8 +1754,6 @@
           "y": 240,
           "w": 280,
           "h": 40,
-          "visible": true,
-          "locked": false,
           "props": {
             "start_mode": "LOAD",
             "play_on_load": true,
@@ -1797,7 +1798,8 @@
             "seg_from": -1,
             "seg_to": -1,
             "baked_sig": "280|40|stretch|100|0|0"
-          }
+          },
+          "tapZones": []
         }
       ],
       "background": {
