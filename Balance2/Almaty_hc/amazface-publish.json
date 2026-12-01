@@ -5,31 +5,31 @@
   "name": "Almaty hc",
   "slug": "Almaty_hc",
   "version": "1.0.0",
-  "publishedAt": "2026-12-01T15:24:58.101Z",
+  "publishedAt": "2026-12-01T16:17:09.001Z",
   "files": {
     "Almaty_hc.zpk": {
-      "sha256": "1db629362203dea3db096a00db9c899c221e5937797380f0029e6723f9bdb699",
-      "size": 297102
+      "sha256": "0ce15ce0d3ca5b01f1157401cdf45d50697b0eb4b6ce656b589333082ac26d09",
+      "size": 347905
     },
     "device.zip": {
-      "sha256": "c7f85c67a5ac2fc2ffb8c9d0a1fdcfb00b82cf6088fd2dca268693ba2576ab28",
-      "size": 313467
+      "sha256": "ee7b5fb6013581448cc24659b9b4a7742e3931237928e1628a8a4e5dc1c8b60d",
+      "size": 414655
     },
     "project.zip": {
-      "sha256": "875b09aa4b7e75d66d46fec04dc9fa6cf31915a68b67119ff8be935afb5ce22d",
-      "size": 1718625
+      "sha256": "5cf99b63c77836ec9cdd5563a4e4d4d3f0974c901a2314ea164cab0d65e809fe",
+      "size": 1994465
     },
     "Almaty_hc.watchface.json": {
-      "sha256": "2e099a7d280cad813431afe93ff4f8367f7ae239441e3fc3763549d72d0fbb25",
-      "size": 4157361
+      "sha256": "cbabfeafaee784f41efa706febc5b0b0bc7365db1222686889916b2b3e0edb86",
+      "size": 4110973
     },
     "Almaty_hc-watch.png": {
-      "sha256": "193f5976c72467c387bda1d900a29e29f181fd1e8e7c5cf63c71e794fad8f19a",
-      "size": 878565
+      "sha256": "e098b2e6d097935faa5806d5292e1c83a5f99f94f60ae046d126ce7432afe737",
+      "size": 906741
     },
     "Almaty_hc-watch-200.png": {
-      "sha256": "4eb57481bf3a95a03e8df3b8f1a7ac829c2962281491972771b71f2a707f8a9d",
-      "size": 57282
+      "sha256": "3fac222ffe69d9801796627fb51c632d666d95df1ef0e5fb054969857218d2c1",
+      "size": 58284
     },
     "Almaty_hc-night.png": {
       "sha256": "dec09e7296f5cbe1db8e53fb09a984951ceca4efbeb99d75aaac060e4d283a1a",
@@ -40,12 +40,12 @@
       "size": 309688
     },
     "Almaty_hc-tap-zones.png": {
-      "sha256": "496ef0b874463b403611c76c768b774c3a87bea9e21626c7b3ccc4fb6938ffb3",
-      "size": 1612263
+      "sha256": "897aac8495a4bc2b50b515f565d72c421eeee7505330c3f8c2051a0b654b333d",
+      "size": 1641083
     },
     "Almaty_hc-watch-qr.png": {
-      "sha256": "de19c73936e76c619cd4e6917fb81359255a19c63160103d3a8425a5417bc82b",
-      "size": 1865336
+      "sha256": "888135a75caed2ac10054257064d139406dd5867659195969597a7bc55ef59cb",
+      "size": 1895113
     }
   }
 }
