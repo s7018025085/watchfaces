@@ -1,0 +1,47 @@
+{
+  "generator": "AmazFace",
+  "schema": 1,
+  "appId": "5675416",
+  "name": "Молния",
+  "slug": "Molniya",
+  "version": "1.0.0",
+  "publishedAt": "2026-12-02T16:08:57.963Z",
+  "files": {
+    "Molniya.zpk": {
+      "sha256": "9ebf6e6884a79b35c23df545e90cde05520aeb6f191bbd18026602d45f51bd2a",
+      "size": 396048
+    },
+    "device.zip": {
+      "sha256": "9d915d3c5921965f5d6e9fc33f5f544693850072f4162301305d6e918902c189",
+      "size": 395949
+    },
+    "project.zip": {
+      "sha256": "d3a7d49692f4e55290a33224d7e614088e994e67c4f314c7d9d2fcca68fca8db",
+      "size": 1692405
+    },
+    "Molniya.watchface.json": {
+      "sha256": "1682ec76ca294a6dc95ef194fdcdcd35c513e118db3cbf37cfbfceb47088cacd",
+      "size": 909896
+    },
+    "Molniya-watch.png": {
+      "sha256": "dbe230b33fd355186bb42efadad088ce87078dfb774222fb82b244f356dd7546",
+      "size": 910236
+    },
+    "Molniya-watch-200.png": {
+      "sha256": "9807ebc173fae5448f89ff9800de3374ea8668ca9af45859660403472b2f342c",
+      "size": 52949
+    },
+    "Molniya-night.png": {
+      "sha256": "c4730ae9c96602bfe8c939cecb70835c4162067e70135932330733d99599396f",
+      "size": 909572
+    },
+    "Molniya-aod.png": {
+      "sha256": "f4a73a3fbb6f8289ddb427081dd6720690e96634fb1f4b1eef47ebfc69366eab",
+      "size": 293398
+    },
+    "Molniya-watch-qr.png": {
+      "sha256": "144b75cf0a37c33bcb48b0d5fd2a4c75bbcf8c83fd62b70af22e398c5cf2e85b",
+      "size": 1895964
+    }
+  }
+}
