@@ -5,43 +5,43 @@
   "name": "Молния",
   "slug": "Molniya",
   "version": "1.0.0",
-  "publishedAt": "2026-12-02T16:31:04.408Z",
+  "publishedAt": "2026-12-02T16:40:31.571Z",
   "files": {
     "Molniya.zpk": {
-      "sha256": "e43b6649cd0bdbbf82ce9d971679eb35633f32a0ff208dddaa7c4f658acea134",
-      "size": 448988
+      "sha256": "083402249d41498d2f87d3241df0c67cb7d5dcded611bde8e1c744d90468e40a",
+      "size": 450530
     },
     "device.zip": {
-      "sha256": "1874dab5fe08fdbcdac689f31d2187602da04a90fed4bba46adcf2154a9de9d0",
-      "size": 453983
+      "sha256": "cef9584910ef78cca64f503faff3bfe5c3f35ebecd9eea0439bd586d889d91ef",
+      "size": 455491
     },
     "project.zip": {
-      "sha256": "fffa074b1c6bed595b2994811718a77e2282f1572bde3c85fda578c8dbd53a88",
-      "size": 1806858
+      "sha256": "5f9ab7a38481826924057282b2959713e7a818b403f185ae0afb1cb3e30a501d",
+      "size": 1821871
     },
     "Molniya.watchface.json": {
-      "sha256": "2d77b309d22db236332194d12b3587aaf254c67d2a3415ea8fe94c75b71b4fc8",
-      "size": 920020
+      "sha256": "7612c6a2d1b4b7420d2aab0e4783b4e1432a627848b5dcc9dac34177b69d1581",
+      "size": 932218
     },
     "Molniya-watch.png": {
-      "sha256": "7bb607a4f32e54c8aec60e9f04288de1bb888913fa76e3e976c74c57583989fc",
-      "size": 912976
+      "sha256": "571f73ed1d9de532370b9ff3aa203a045e2f472dc3f38441171543a63eb3f14d",
+      "size": 915681
     },
     "Molniya-watch-200.png": {
-      "sha256": "e1f3f5f79967cc8e605da1c0b14bd8a90894dddcf883edfe96f6550775c705a8",
-      "size": 53084
+      "sha256": "fd32bad62cc7af3b23014b5f892728c9b69072cb669b4832a48b64a886ecc40d",
+      "size": 52879
     },
     "Molniya-night.png": {
-      "sha256": "4f165b63f94d5abbfde349d909fc7079b0ff9c31b6933e20a06c4e16c1168ca5",
-      "size": 912555
+      "sha256": "e2b1cf14b05e6556c11a564fb1589a2217c188ee848a96c34ca023a959e5a25c",
+      "size": 915393
     },
     "Molniya-aod.png": {
       "sha256": "f4a73a3fbb6f8289ddb427081dd6720690e96634fb1f4b1eef47ebfc69366eab",
       "size": 293398
     },
     "Molniya-watch-qr.png": {
-      "sha256": "f3aedd5056520d7a92d4c3d482680b9a055761c098f489a5028ae71f170c7ab4",
-      "size": 1899876
+      "sha256": "bcf6d8bb9f7a15913443939d084d36cf2a5a61bcd7ba1cf4f6e1dff7ec8ab3c2",
+      "size": 1901709
     }
   }
 }
