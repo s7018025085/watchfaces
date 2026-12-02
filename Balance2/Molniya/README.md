@@ -11,7 +11,7 @@
 | ![Дневной · основной](Molniya-watch.png) | ![Ночной](Molniya-night.png) | ![AOD](Molniya-aod.png) |
 
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-12-02T16:08:57.963Z
+- **Опубликовано:** 2026-12-02T16:40:31.571Z
 - **Установочный пакет:** [Molniya.zpk](https://raw.githubusercontent.com/s7018025085/watchfaces/main/Balance2/Molniya/Molniya.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/s7018025085/watchfaces/main/Balance2/Molniya/Molniya.zpk`
 
