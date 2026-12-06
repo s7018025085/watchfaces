@@ -11,7 +11,7 @@
 | ![Дневной · основной](MH784-watch.png) | ![AOD](MH784-aod.png) |
 
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-12-06T19:01:55.867Z
+- **Опубликовано:** 2026-12-06T19:06:17.903Z
 - **Установочный пакет:** [MH784.zpk](https://raw.githubusercontent.com/s7018025085/watchfaces/main/Balance2/MH784/MH784.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/s7018025085/watchfaces/main/Balance2/MH784/MH784.zpk`
 
