@@ -5,43 +5,43 @@
   "name": "Слава",
   "slug": "Slava",
   "version": "1.0.0",
-  "publishedAt": "2026-12-06T05:58:53.554Z",
+  "publishedAt": "2026-12-06T06:02:49.333Z",
   "files": {
     "Slava.zpk": {
-      "sha256": "d0f1256e1dcc93494f8f24f3a3482a40c7aa23ed47cd585dfb84ebeb0d297332",
-      "size": 579158
+      "sha256": "482d8a00931ff3a2f073488c675866955d24a0a37b47f2320c49c01daf416a6d",
+      "size": 579596
     },
     "device.zip": {
-      "sha256": "ce32b743d715947a689016a28a8502e5d467e408d1caba84d9a9b6d48992b6fb",
-      "size": 583730
+      "sha256": "65fe1fe91b583f67ea3f3bd768b36a2c3ea19ecbb972d18c1353ffb7ef43683b",
+      "size": 584187
     },
     "project.zip": {
-      "sha256": "88ef500a558aafc289ea86a098756e7f746762ad2b92b14e01c3d67b5f16ec69",
-      "size": 2374565
+      "sha256": "9c78a6145a4c59bdbda64652559e1d847adfde5e61368c0bab9124edc36a8180",
+      "size": 2366669
     },
     "Slava.watchface.json": {
-      "sha256": "59bebc6b0ec57148b41b5b6cce74362dd878845a06d27354abbe55ad32f15015",
-      "size": 4628298
+      "sha256": "c3dd64110fa4693ebd80fa96104a67cf2e86a532e5e8111f54d1c250c1fff53d",
+      "size": 4627711
     },
     "Slava-watch.png": {
-      "sha256": "1e8ec7a5c70c45c4dfbff48b34b4281ce29b04407ddfee4e2a3384bc0aa22eea",
-      "size": 973709
+      "sha256": "294272d41810080f50c66280a8749500353081bcb9159cce83ebbe5dd60b720b",
+      "size": 974345
     },
     "Slava-watch-200.png": {
-      "sha256": "1def086acf618750d084c8bca2583fdb1b6dc03e2839e8e627f0242e2d788f9d",
-      "size": 55985
+      "sha256": "734a1eed4bf3efc4980306db6d87f145f9b1c02d6c5ac337bea5b36e76120111",
+      "size": 56102
     },
     "Slava-night.png": {
-      "sha256": "cc118da844fcdc79fde328bdc18c573de6956aa1b55b2dff206f797f4297d82b",
-      "size": 916568
+      "sha256": "75d9b7ca5312e19fe2df19a01c6c8d1bd3a9c783418e3af10c764e7e4a670412",
+      "size": 918967
     },
     "Slava-aod.png": {
       "sha256": "baba0406efc1887525543e56a2bbebf12665cc574d0611bcaab8121794ccfd3d",
       "size": 304137
     },
     "Slava-watch-qr.png": {
-      "sha256": "1d7de125c641c31eef8418b389d39219fd824119e080b4c857f6df0fb8dcdd99",
-      "size": 1828562
+      "sha256": "bd3aacd194151c34b92bf57bc5d9bdc2489813f41726cd579864d46aca871c27",
+      "size": 1830094
     }
   }
 }
