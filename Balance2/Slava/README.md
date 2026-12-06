@@ -11,7 +11,7 @@
 | ![Дневной · основной](Slava-watch.png) | ![Ночной](Slava-night.png) | ![AOD](Slava-aod.png) |
 
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-12-06T05:58:53.554Z
+- **Опубликовано:** 2026-12-06T06:02:49.333Z
 - **Установочный пакет:** [Slava.zpk](https://raw.githubusercontent.com/s7018025085/watchfaces/main/Balance2/Slava/Slava.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/s7018025085/watchfaces/main/Balance2/Slava/Slava.zpk`
 
