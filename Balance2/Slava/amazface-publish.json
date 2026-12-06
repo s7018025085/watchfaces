@@ -1,0 +1,47 @@
+{
+  "generator": "AmazFace",
+  "schema": 1,
+  "appId": "5600800",
+  "name": "Слава",
+  "slug": "Slava",
+  "version": "1.0.0",
+  "publishedAt": "2026-12-06T05:58:53.554Z",
+  "files": {
+    "Slava.zpk": {
+      "sha256": "d0f1256e1dcc93494f8f24f3a3482a40c7aa23ed47cd585dfb84ebeb0d297332",
+      "size": 579158
+    },
+    "device.zip": {
+      "sha256": "ce32b743d715947a689016a28a8502e5d467e408d1caba84d9a9b6d48992b6fb",
+      "size": 583730
+    },
+    "project.zip": {
+      "sha256": "88ef500a558aafc289ea86a098756e7f746762ad2b92b14e01c3d67b5f16ec69",
+      "size": 2374565
+    },
+    "Slava.watchface.json": {
+      "sha256": "59bebc6b0ec57148b41b5b6cce74362dd878845a06d27354abbe55ad32f15015",
+      "size": 4628298
+    },
+    "Slava-watch.png": {
+      "sha256": "1e8ec7a5c70c45c4dfbff48b34b4281ce29b04407ddfee4e2a3384bc0aa22eea",
+      "size": 973709
+    },
+    "Slava-watch-200.png": {
+      "sha256": "1def086acf618750d084c8bca2583fdb1b6dc03e2839e8e627f0242e2d788f9d",
+      "size": 55985
+    },
+    "Slava-night.png": {
+      "sha256": "cc118da844fcdc79fde328bdc18c573de6956aa1b55b2dff206f797f4297d82b",
+      "size": 916568
+    },
+    "Slava-aod.png": {
+      "sha256": "baba0406efc1887525543e56a2bbebf12665cc574d0611bcaab8121794ccfd3d",
+      "size": 304137
+    },
+    "Slava-watch-qr.png": {
+      "sha256": "1d7de125c641c31eef8418b389d39219fd824119e080b4c857f6df0fb8dcdd99",
+      "size": 1828562
+    }
+  }
+}
