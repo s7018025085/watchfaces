@@ -19,7 +19,7 @@
 ![Зоны нажатия](Slava-tap-zones.png)
 
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-12-07T16:06:14.421Z
+- **Опубликовано:** 2026-12-07T16:10:48.875Z
 - **Установочный пакет:** [Slava.zpk](https://raw.githubusercontent.com/s7018025085/watchfaces/main/Balance2/Slava/Slava.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/s7018025085/watchfaces/main/Balance2/Slava/Slava.zpk`
 
