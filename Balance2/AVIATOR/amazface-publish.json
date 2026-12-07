@@ -5,39 +5,43 @@
   "name": "AVIATOR",
   "slug": "AVIATOR",
   "version": "1.0.0",
-  "publishedAt": "2026-12-07T16:45:12.181Z",
+  "publishedAt": "2026-12-07T17:00:37.737Z",
   "files": {
     "AVIATOR.zpk": {
-      "sha256": "8fd9b14342e0ecdb0b22f051ec03cf40bcba4fd508a18e66c4b4214ea5bda276",
-      "size": 361180
+      "sha256": "da5d815b8488b4a5614d7be22c626a6a8a415055c490dc78b9da2a887e30d9bc",
+      "size": 399599
     },
     "device.zip": {
-      "sha256": "a7ee8ea070df85a382748266d8757c9455632950abef920886e51615e9e59aaa",
-      "size": 361323
+      "sha256": "5aba66f021f1a31a4634f6a41ac2339c0941f481611be80f4103eaa76e355b23",
+      "size": 425909
     },
     "project.zip": {
-      "sha256": "21680bd983a25096ca82e08d7cc4934b48243f9f5485e218f6f68ab759761309",
-      "size": 1624925
+      "sha256": "c27e682c4fe10118bf33ee1735a82603ca3cb9d118edf0a59fc100af8d7e318e",
+      "size": 1737963
     },
     "AVIATOR.watchface.json": {
-      "sha256": "e114eaa16edafc4665e7dd88c4e6af0c6140db57e0ef8527835fbbe507c83e71",
-      "size": 2166735
+      "sha256": "ebff60e707869c6fa53e2e7d881ce242429255e08c0e946fe075dbb8f3baa906",
+      "size": 2157087
     },
     "AVIATOR-watch.png": {
-      "sha256": "07e1b2de06c4e370fb3d3bafc856605a1070b2b084845308ad34a755cd13d66d",
-      "size": 891711
+      "sha256": "0bb5654467038153fed1d96df003c4f5317e049480d4fefea9e6616b1db494ce",
+      "size": 816948
     },
     "AVIATOR-watch-200.png": {
-      "sha256": "a8ba599de71e9e0242bcf363ffa77ded40cf9e3e0c866e9cd309c1e68a43b243",
-      "size": 53442
+      "sha256": "ec151ee98289eac5900eb21311273b81a676838147b85a213b2dfcf8f96053a8",
+      "size": 52433
     },
     "AVIATOR-aod.png": {
       "sha256": "f4a73a3fbb6f8289ddb427081dd6720690e96634fb1f4b1eef47ebfc69366eab",
       "size": 293398
     },
+    "AVIATOR-tap-zones.png": {
+      "sha256": "10417d28ac8d0721fca4c93fe73ced59e682d2cc9b3c640ddaa421453a66cf25",
+      "size": 1526605
+    },
     "AVIATOR-watch-qr.png": {
-      "sha256": "37808f64fa30320230c7b3ee97b1701d9f4f48347b40fb559142523d78cbdeee",
-      "size": 1859698
+      "sha256": "5bb223d9ef391e529d221b69f15fbe6450e83c468c8060925661922fc474304d",
+      "size": 1787413
     }
   }
 }
