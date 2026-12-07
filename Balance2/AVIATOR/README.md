@@ -10,8 +10,14 @@
 | :--: | :--: |
 | ![Дневной · основной](AVIATOR-watch.png) | ![AOD](AVIATOR-aod.png) |
 
+## Зоны нажатия
+
+Номера на циферблате соответствуют списку справа: там указано, что открывается по нажатию.
+
+![Зоны нажатия](AVIATOR-tap-zones.png)
+
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-12-07T16:45:12.181Z
+- **Опубликовано:** 2026-12-07T17:00:37.737Z
 - **Установочный пакет:** [AVIATOR.zpk](https://raw.githubusercontent.com/s7018025085/watchfaces/main/Balance2/AVIATOR/AVIATOR.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/s7018025085/watchfaces/main/Balance2/AVIATOR/AVIATOR.zpk`
 
@@ -30,5 +36,6 @@
 - `AVIATOR-aod.png` — превью AOD в полном качестве
 - `AVIATOR-watch-200.png` — уменьшенный дневной мокап высотой 200 px
 - `AVIATOR-watch-qr.png` — мокап часов с циферблатом и QR-кодом
+- `AVIATOR-tap-zones.png` — карта зон нажатия: что открывается по тапу
 - `AVIATOR.watchface.json` — исходник циферблата для редактора AmazFace («Открыть»)
 - `amazface-publish.json` — служебный файл AmazFace: защищает папку от случайной перезаписи другим проектом
