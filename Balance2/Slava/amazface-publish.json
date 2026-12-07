@@ -5,43 +5,51 @@
   "name": "Слава",
   "slug": "Slava",
   "version": "1.0.0",
-  "publishedAt": "2026-12-06T06:02:49.333Z",
+  "publishedAt": "2026-12-07T16:06:14.421Z",
   "files": {
     "Slava.zpk": {
-      "sha256": "482d8a00931ff3a2f073488c675866955d24a0a37b47f2320c49c01daf416a6d",
-      "size": 579596
+      "sha256": "a82661bfaf51f6d538f0844ce241688b7d855ac85e14eae1046bb36cdc10fa99",
+      "size": 626576
     },
     "device.zip": {
-      "sha256": "65fe1fe91b583f67ea3f3bd768b36a2c3ea19ecbb972d18c1353ffb7ef43683b",
-      "size": 584187
+      "sha256": "0fecb3b87074abb7609bbb1638b9e846732461c6f9702aeff501ab48ae6c00ce",
+      "size": 652931
     },
     "project.zip": {
-      "sha256": "9c78a6145a4c59bdbda64652559e1d847adfde5e61368c0bab9124edc36a8180",
-      "size": 2366669
+      "sha256": "25ffaa3ce39802eabc5d88e7cdf89655705265d16d33e09ac94f51656a4f36f4",
+      "size": 2520468
     },
     "Slava.watchface.json": {
-      "sha256": "c3dd64110fa4693ebd80fa96104a67cf2e86a532e5e8111f54d1c250c1fff53d",
-      "size": 4627711
+      "sha256": "1d6fdb230718eb08aff71937673c2a7ad9c2ed353bb4505ad65c9ddf66c0d63d",
+      "size": 4638959
     },
     "Slava-watch.png": {
-      "sha256": "294272d41810080f50c66280a8749500353081bcb9159cce83ebbe5dd60b720b",
-      "size": 974345
+      "sha256": "884b867e613341e9ba62e621e48bf53e7005995e4be484ff43fa54c159913b3c",
+      "size": 987208
     },
     "Slava-watch-200.png": {
-      "sha256": "734a1eed4bf3efc4980306db6d87f145f9b1c02d6c5ac337bea5b36e76120111",
-      "size": 56102
+      "sha256": "82adc1021b071b046d718c51351f6b0140aa2e7c5fc2d2dcfd3009cc6d3dc28e",
+      "size": 57316
     },
     "Slava-night.png": {
-      "sha256": "75d9b7ca5312e19fe2df19a01c6c8d1bd3a9c783418e3af10c764e7e4a670412",
-      "size": 918967
+      "sha256": "1728731aa971d3d28bf53545636f51808141b89f7e54007f3e5e2db025807a22",
+      "size": 919015
     },
     "Slava-aod.png": {
-      "sha256": "baba0406efc1887525543e56a2bbebf12665cc574d0611bcaab8121794ccfd3d",
-      "size": 304137
+      "sha256": "99de4605cb4b408d5963e6468783c436d173a81d5b48d64afbfd5463a2ec2f35",
+      "size": 304614
+    },
+    "Slava-tap-zones.png": {
+      "sha256": "a7f88dff5be95bd762bb133ca33fe16e5381863c3802d0cef8fd8e418439d7ee",
+      "size": 1716211
+    },
+    "Slava-watch.gif": {
+      "sha256": "e5bb456c51ede592a569d1d68413e65b309d038d5818b172fb2774a3c24b548e",
+      "size": 150676
     },
     "Slava-watch-qr.png": {
-      "sha256": "bd3aacd194151c34b92bf57bc5d9bdc2489813f41726cd579864d46aca871c27",
-      "size": 1830094
+      "sha256": "c97f8351e333f9caef0618e74ec1e34746d7074c921f4b6cc2d66d89b5524a77",
+      "size": 1963708
     }
   }
 }
