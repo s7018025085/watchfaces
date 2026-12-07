@@ -5,43 +5,43 @@
   "name": "AVIATOR",
   "slug": "AVIATOR",
   "version": "1.0.0",
-  "publishedAt": "2026-12-07T17:00:37.737Z",
+  "publishedAt": "2026-12-07T17:04:58.798Z",
   "files": {
     "AVIATOR.zpk": {
-      "sha256": "da5d815b8488b4a5614d7be22c626a6a8a415055c490dc78b9da2a887e30d9bc",
-      "size": 399599
+      "sha256": "c692871391d327807ac1b6373f9cd2e49bd1397a1a8af10372288f96a29cf1e3",
+      "size": 398620
     },
     "device.zip": {
-      "sha256": "5aba66f021f1a31a4634f6a41ac2339c0941f481611be80f4103eaa76e355b23",
-      "size": 425909
+      "sha256": "d6f5e46943efa4ff6b23c2e7d8e2105e3d693637de35140575a183156b9bb78d",
+      "size": 424951
     },
     "project.zip": {
-      "sha256": "c27e682c4fe10118bf33ee1735a82603ca3cb9d118edf0a59fc100af8d7e318e",
-      "size": 1737963
+      "sha256": "ef0ecd96a414aee0b3617688f4f21141a4b46e1e8af161355e5c4ff455364a3e",
+      "size": 1735998
     },
     "AVIATOR.watchface.json": {
-      "sha256": "ebff60e707869c6fa53e2e7d881ce242429255e08c0e946fe075dbb8f3baa906",
-      "size": 2157087
+      "sha256": "ed9af31977c808628c8274fa46896df45470c981734615917dd636ef0dd0319a",
+      "size": 2158005
     },
     "AVIATOR-watch.png": {
-      "sha256": "0bb5654467038153fed1d96df003c4f5317e049480d4fefea9e6616b1db494ce",
-      "size": 816948
+      "sha256": "437cab66f3fd5f483c9862c8ae0821db942600c8ce28efd1ff0034ccf8c64b5b",
+      "size": 817940
     },
     "AVIATOR-watch-200.png": {
-      "sha256": "ec151ee98289eac5900eb21311273b81a676838147b85a213b2dfcf8f96053a8",
-      "size": 52433
+      "sha256": "b20de465942bcd863dc4f75d84090b5b34f623972d074f81ad3c58cca5568d1b",
+      "size": 52584
     },
     "AVIATOR-aod.png": {
       "sha256": "f4a73a3fbb6f8289ddb427081dd6720690e96634fb1f4b1eef47ebfc69366eab",
       "size": 293398
     },
     "AVIATOR-tap-zones.png": {
-      "sha256": "10417d28ac8d0721fca4c93fe73ced59e682d2cc9b3c640ddaa421453a66cf25",
-      "size": 1526605
+      "sha256": "758fd4958c4b386f6f509ca67dd1193b521ded817cca13d7b35699245aac2195",
+      "size": 1527916
     },
     "AVIATOR-watch-qr.png": {
-      "sha256": "5bb223d9ef391e529d221b69f15fbe6450e83c468c8060925661922fc474304d",
-      "size": 1787413
+      "sha256": "4afccce3700f993bb96c95a4c0463c5f02909c6705741a42b3cfc064fc7e3be1",
+      "size": 1790163
     }
   }
 }
