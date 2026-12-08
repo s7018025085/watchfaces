@@ -5,47 +5,47 @@
   "name": "AVIATOR",
   "slug": "AVIATOR",
   "version": "1.0.0",
-  "publishedAt": "2026-12-08T18:45:38.702Z",
+  "publishedAt": "2026-12-08T18:58:53.178Z",
   "files": {
     "AVIATOR.zpk": {
-      "sha256": "03722e87d0b10d9aae4b374410ddf0a469ea7d329c399943871273c219d3ca5a",
-      "size": 435488
+      "sha256": "dfa1eefba060e144929e2ebaba834da87e257034c3be691fe5095133d573d903",
+      "size": 364884
     },
     "device.zip": {
-      "sha256": "b8b237fa1ac0479f8295cf299135a0fe32ce348073b877d53f76374088e01d8f",
-      "size": 471264
+      "sha256": "80c04d76a22a2ef5acdfc08376ad8e206eb84a0509dd1985bb87ff643864b475",
+      "size": 400813
     },
     "project.zip": {
-      "sha256": "c7c36ebadd14f8a770bc4642c355fefd8ce00654944e53e7b7c13180427b6628",
-      "size": 1976914
+      "sha256": "b081e35663447ecddc468a4c5e835ffdb40fe82cd297fafc45c89f202b813b5e",
+      "size": 1557195
     },
     "AVIATOR.watchface.json": {
-      "sha256": "f4b7adbcd075a34419ff1b9c37ed109b51759a7036c3548606fc83292ac6b807",
-      "size": 2216591
+      "sha256": "08d0e03371601ed5d5ad316f23b5ba562430747e56b3eca54ed6cdc460c051f6",
+      "size": 2113016
     },
     "AVIATOR-watch.png": {
-      "sha256": "8674ddd20c5175dc4638a380ca4d65c60fda09a55a436c14f54d08ba88762c63",
-      "size": 895139
+      "sha256": "37751e9f23fa177ef188d7e3788a5ac394f9decffa648ba548777d7326f9d664",
+      "size": 604774
     },
     "AVIATOR-watch-200.png": {
-      "sha256": "43d2f95f614cc297d1f6661c2124d9f120be67dc240b988c09be9e1583ad348e",
-      "size": 53640
+      "sha256": "7f84da2f0ff62a911684a51935a4266481c7e846667e2c20204abc7f48334734",
+      "size": 45845
     },
     "AVIATOR-night.png": {
-      "sha256": "684988347b9de50b4e1e0f4b3219c99bf245169c9ba805aac52bd201e719d70a",
-      "size": 894226
+      "sha256": "36871e52cfee9bac0646b1931d44edcc2a73490c42f39af6bd78050a63384adf",
+      "size": 604014
     },
     "AVIATOR-aod.png": {
       "sha256": "e3709e5f8a01dfe066de44df79183fc5a71225178a688f7d2624b3af13a6dc8f",
       "size": 312887
     },
     "AVIATOR-tap-zones.png": {
-      "sha256": "afe4e6480267c23f9d21759b122620196cc04e2fb544f8a4a1ac930321a88049",
-      "size": 1642193
+      "sha256": "38e3458b9e0f89b1cfb010e3381c7c9a0d302bfd9b445bf748b29a7ba07f3cfe",
+      "size": 1358860
     },
     "AVIATOR-watch-qr.png": {
-      "sha256": "d49e98375dbe6e8212574232ccbb2317e860086ba627f13525e845af5f5e173b",
-      "size": 1863388
+      "sha256": "9b71e4634c56ebbfe97fcbc2eff267f842c00cf9cbff6871391ac4275610d9e3",
+      "size": 1573546
     }
   }
 }
