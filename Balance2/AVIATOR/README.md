@@ -17,7 +17,7 @@
 ![Зоны нажатия](AVIATOR-tap-zones.png)
 
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-12-09T03:06:43.380Z
+- **Опубликовано:** 2026-12-09T03:24:04.979Z
 - **Установочный пакет:** [AVIATOR.zpk](https://raw.githubusercontent.com/s7018025085/watchfaces/main/Balance2/AVIATOR/AVIATOR.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/s7018025085/watchfaces/main/Balance2/AVIATOR/AVIATOR.zpk`
 
