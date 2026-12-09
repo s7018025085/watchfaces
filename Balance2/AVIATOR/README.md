@@ -6,9 +6,9 @@
 
 ## Превью циферблата
 
-| Дневной · основной | Ночной | AOD |
-| :--: | :--: | :--: |
-| ![Дневной · основной](AVIATOR-watch.png) | ![Ночной](AVIATOR-night.png) | ![AOD](AVIATOR-aod.png) |
+| Дневной · основной | AOD |
+| :--: | :--: |
+| ![Дневной · основной](AVIATOR-watch.png) | ![AOD](AVIATOR-aod.png) |
 
 ## Зоны нажатия
 
@@ -17,7 +17,7 @@
 ![Зоны нажатия](AVIATOR-tap-zones.png)
 
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-12-09T03:24:04.979Z
+- **Опубликовано:** 2026-12-09T03:31:35.381Z
 - **Установочный пакет:** [AVIATOR.zpk](https://raw.githubusercontent.com/s7018025085/watchfaces/main/Balance2/AVIATOR/AVIATOR.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/s7018025085/watchfaces/main/Balance2/AVIATOR/AVIATOR.zpk`
 
@@ -33,7 +33,6 @@
 - `device.zip` — содержимое для устройства (то же, что внутри пакета)
 - `project.zip` — полный проект Zepp OS
 - `AVIATOR-watch.png` — дневной, основной циферблат в полном качестве
-- `AVIATOR-night.png` — ночной циферблат в полном качестве
 - `AVIATOR-aod.png` — превью AOD в полном качестве
 - `AVIATOR-watch-200.png` — уменьшенный дневной мокап высотой 200 px
 - `AVIATOR-watch-qr.png` — мокап часов с циферблатом и QR-кодом
