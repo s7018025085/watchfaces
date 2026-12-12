@@ -17,7 +17,7 @@
 ![Зоны нажатия](MH784-tap-zones.png)
 
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-12-12T17:04:20.085Z
+- **Опубликовано:** 2026-12-12T17:15:25.424Z
 - **Установочный пакет:** [MH784.zpk](https://raw.githubusercontent.com/s7018025085/watchfaces/main/Balance2/MH784/MH784.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/s7018025085/watchfaces/main/Balance2/MH784/MH784.zpk`
 
