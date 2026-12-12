@@ -5,39 +5,39 @@
   "name": "MH784",
   "slug": "MH784",
   "version": "1.0.0",
-  "publishedAt": "2026-12-12T16:30:26.545Z",
+  "publishedAt": "2026-12-12T16:38:13.662Z",
   "files": {
     "MH784.zpk": {
-      "sha256": "ae1a49f34d27d6c37d69a9a831ed76e8b245db5cbfd509781e5e25b64dac1560",
-      "size": 436192
+      "sha256": "833ec11ea7926a99cdc3ea545e694ae9ebca6867be77fe1537be14b07dce9411",
+      "size": 435930
     },
     "device.zip": {
-      "sha256": "3cf47314c5effc4c5eae1e69c6ae6bc5fb9af4e4631771b15dfad765fc8cc4e1",
-      "size": 475149
+      "sha256": "8ca650b6936b9219f905a60f38e49b23f39bf48e0104ad3282d51bdf63ca6ed4",
+      "size": 474937
     },
     "project.zip": {
-      "sha256": "81c82bc433eaecbcccde0c9509e87c0c7926e3bd85dfd7e579baba91dfe80c5b",
-      "size": 1635957
+      "sha256": "19de0b07a1d255df1a200b51ee43ea73cee4ee6b3cbbc6aafb0e28c9b0ed553b",
+      "size": 1633501
     },
     "MH784.watchface.json": {
-      "sha256": "7678384a4fad732f934a727bd27a493062d49c572fb047d98b386ab94d7935cf",
-      "size": 3573861
+      "sha256": "4ad2c3e97ee0a5a977c78c4d4f30d321aa373bd41da0985517e5482fe076a21c",
+      "size": 3573569
     },
     "MH784-watch.png": {
-      "sha256": "36305d8a6fa070570c73655574db586cc8e766904abc6489cccc1d817e28a2c1",
-      "size": 622882
+      "sha256": "e6a933a42f92404da18c12cd71e255f7a619080a7d14314baad26b088436568b",
+      "size": 622513
     },
     "MH784-watch-200.png": {
-      "sha256": "0f262809b5b24a03e7aaadd7e78d8fbc1977ff876971a14b14b88dcda29b94f0",
-      "size": 47919
+      "sha256": "48fab46d87a70f911764f2a037896fa5054bb132e6df56382b7613083aebd76e",
+      "size": 47646
     },
     "MH784-aod.png": {
       "sha256": "163a8723a91dbaff49b54574800a50741e3521f05f16d2d17f2ca679ae260eb0",
       "size": 293385
     },
     "MH784-watch-qr.png": {
-      "sha256": "f2d5391408999c9d2d66ac3abdb86111795552e77d0d5c8a67f23bdafe81e41e",
-      "size": 1469618
+      "sha256": "ca6f3ab864c6944ee9f719c879604b11d5092f9d527b1881d267aac0ba631612",
+      "size": 1468283
     }
   }
 }
