@@ -5,39 +5,47 @@
   "name": "MH784",
   "slug": "MH784",
   "version": "1.0.0",
-  "publishedAt": "2026-12-12T16:38:13.662Z",
+  "publishedAt": "2026-12-12T17:04:20.085Z",
   "files": {
     "MH784.zpk": {
-      "sha256": "833ec11ea7926a99cdc3ea545e694ae9ebca6867be77fe1537be14b07dce9411",
-      "size": 435930
+      "sha256": "00efe187315a4187f216ea47e275715f691866ac95175072c91161bc0739bd5d",
+      "size": 442407
     },
     "device.zip": {
-      "sha256": "8ca650b6936b9219f905a60f38e49b23f39bf48e0104ad3282d51bdf63ca6ed4",
-      "size": 474937
+      "sha256": "3f9340f2b56f604ab0e3a4f78d1708eb4d94e23b24757800a825107cb7f12f83",
+      "size": 481276
     },
     "project.zip": {
-      "sha256": "19de0b07a1d255df1a200b51ee43ea73cee4ee6b3cbbc6aafb0e28c9b0ed553b",
-      "size": 1633501
+      "sha256": "066d47905fefeb6517243bb758632f0f7a233c9d541e1da4bff5c5b0f41ae794",
+      "size": 1723820
     },
     "MH784.watchface.json": {
-      "sha256": "4ad2c3e97ee0a5a977c78c4d4f30d321aa373bd41da0985517e5482fe076a21c",
-      "size": 3573569
+      "sha256": "fd308a6c52555adc7fbaeee512f3e134f5a4ac63647abccabfd6811ec44d84e0",
+      "size": 3604362
     },
     "MH784-watch.png": {
-      "sha256": "e6a933a42f92404da18c12cd71e255f7a619080a7d14314baad26b088436568b",
-      "size": 622513
+      "sha256": "aa8a1f9eb03b7efd948a09d648ed614dfca3fb59242a2d1b40852d450c0f83ea",
+      "size": 622515
     },
     "MH784-watch-200.png": {
-      "sha256": "48fab46d87a70f911764f2a037896fa5054bb132e6df56382b7613083aebd76e",
-      "size": 47646
+      "sha256": "9c1f38cb64dc348b441899c5f306f29a70833af8dc2bce3b0c9b4145cd43bd42",
+      "size": 47799
+    },
+    "MH784-night.png": {
+      "sha256": "d48415a7df959d5e2b2f99f800cfa03b863308c30106f96ce4bbf9d0d5b4dec3",
+      "size": 622002
     },
     "MH784-aod.png": {
       "sha256": "163a8723a91dbaff49b54574800a50741e3521f05f16d2d17f2ca679ae260eb0",
       "size": 293385
     },
+    "MH784-tap-zones.png": {
+      "sha256": "898e217dc25894baf93d7e343cb6adb39e0dd36b077847fc77cd758eeec9ad46",
+      "size": 1278687
+    },
     "MH784-watch-qr.png": {
-      "sha256": "ca6f3ab864c6944ee9f719c879604b11d5092f9d527b1881d267aac0ba631612",
-      "size": 1468283
+      "sha256": "420944041e97a42918fc7a322b2783253f25574733faf29cce4bc34011242b5d",
+      "size": 1468287
     }
   }
 }
