@@ -1,0 +1,43 @@
+{
+  "generator": "AmazFace",
+  "schema": 1,
+  "appId": "8214611",
+  "name": "New2027",
+  "slug": "New2027",
+  "version": "1.0.0",
+  "publishedAt": "2026-12-12T19:02:43.719Z",
+  "files": {
+    "New2027.zpk": {
+      "sha256": "ab119980ec5d4a0eea0ad47c68700957f47d7c2c43918fd4625c42e62e214c1a",
+      "size": 470399
+    },
+    "device.zip": {
+      "sha256": "c8780cda764d2c677d928b6fbb5e97762631aa53ea46d51b3c1cf82980593881",
+      "size": 471951
+    },
+    "project.zip": {
+      "sha256": "c4cb575ddcecaea0282edbc0f74102e8974714129047b0fe40bb0397852107cf",
+      "size": 2328941
+    },
+    "New2027.watchface.json": {
+      "sha256": "a4aeb1ab69b7c619d3a998f69141e02bb7bdca9a70a2f2c1d3ecbe43628ec667",
+      "size": 4261764
+    },
+    "New2027-watch.png": {
+      "sha256": "b583b61ccd63ca6f0c252845539add70f1b579c8bc01c8a7bade8a61f22293ae",
+      "size": 1100349
+    },
+    "New2027-watch-200.png": {
+      "sha256": "8ca0d249836a86cd202120b47c4b96ca44aabfbcc7f0766e35ad4b1e219a994d",
+      "size": 62694
+    },
+    "New2027-aod.png": {
+      "sha256": "163a8723a91dbaff49b54574800a50741e3521f05f16d2d17f2ca679ae260eb0",
+      "size": 293385
+    },
+    "New2027-watch-qr.png": {
+      "sha256": "a3a157031b2adb0980f629fa58f2a161e69267daa313fa5fa8bee4e31344e21b",
+      "size": 1992899
+    }
+  }
+}
