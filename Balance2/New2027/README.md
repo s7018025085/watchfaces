@@ -11,7 +11,7 @@
 | ![Дневной · основной](New2027-watch.png) | ![AOD](New2027-aod.png) |
 
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-12-12T19:02:43.719Z
+- **Опубликовано:** 2026-12-12T19:07:29.963Z
 - **Установочный пакет:** [New2027.zpk](https://raw.githubusercontent.com/s7018025085/watchfaces/main/Balance2/New2027/New2027.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/s7018025085/watchfaces/main/Balance2/New2027/New2027.zpk`
 
