@@ -17,7 +17,7 @@
 ![Зоны нажатия](Test76-tap-zones.png)
 
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-12-20T18:12:50.469Z
+- **Опубликовано:** 2026-12-20T18:25:31.686Z
 - **Установочный пакет:** [Test76.zpk](https://raw.githubusercontent.com/s7018025085/watchfaces/main/Balance2/Test76/Test76.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/s7018025085/watchfaces/main/Balance2/Test76/Test76.zpk`
 
