@@ -1,0 +1,47 @@
+{
+  "generator": "AmazFace",
+  "schema": 1,
+  "appId": "3412828",
+  "name": "Test76",
+  "slug": "Test76",
+  "version": "1.0.0",
+  "publishedAt": "2026-12-20T18:12:50.469Z",
+  "files": {
+    "Test76.zpk": {
+      "sha256": "0688b80db6f343698db3564cae0eb32923abc846d23ab2fc2a39acceb85763c9",
+      "size": 2483452
+    },
+    "device.zip": {
+      "sha256": "1f12d5564c0804a4a70e166b1561d4132be1d973a8943264f8d3e9f1a1f19455",
+      "size": 2524730
+    },
+    "project.zip": {
+      "sha256": "dc9e75dfbe43114ae0c2d76665736197de05f14d9a3f903a1ece1392ca46a4d2",
+      "size": 5374546
+    },
+    "Test76.watchface.json": {
+      "sha256": "b7fb68719badc926d9fa9e696c8c8a2f1617033aa3e3b62eb053774aa9ca39b6",
+      "size": 4747387
+    },
+    "Test76-watch.png": {
+      "sha256": "687dcb8fde02a63044542385d0643bc1f10710851ccb88d8d701ea78f3a02256",
+      "size": 321555
+    },
+    "Test76-watch-200.png": {
+      "sha256": "070edc3ad91abefbd94eb37272fbdab5dddc34b28932994f5372c7f7f6ac59d6",
+      "size": 29149
+    },
+    "Test76-aod.png": {
+      "sha256": "03ce6aa5624ac922d052ecc19da5660b971297fa6dc356c1a24c4f3b0778cd29",
+      "size": 309173
+    },
+    "Test76-tap-zones.png": {
+      "sha256": "64df8d37f72ed2d57770b51c5449576a5a1b1c24b2b3a82daa4d1a8141aa192e",
+      "size": 947835
+    },
+    "Test76-watch-qr.png": {
+      "sha256": "297be19678ac38261daa3306f0a933aedc96d703527f6820202af6a201455350",
+      "size": 1159739
+    }
+  }
+}
