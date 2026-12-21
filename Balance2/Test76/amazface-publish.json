@@ -5,43 +5,43 @@
   "name": "Test76",
   "slug": "Test76",
   "version": "1.0.0",
-  "publishedAt": "2026-12-21T11:16:18.708Z",
+  "publishedAt": "2026-12-21T11:22:35.666Z",
   "files": {
     "Test76.zpk": {
-      "sha256": "50ff1ac15db272ec9a6bce52f018b79a734de7baa06c908c448bafa2a4416605",
-      "size": 1742853
+      "sha256": "f662f74dd3e4b016210117cb68fdc36e99bc8f564e888ead23481db3cb385821",
+      "size": 1742842
     },
     "device.zip": {
-      "sha256": "cb89cb8e9013f935b8cbce3d5f6f8686c6c89aaa3457efb493917c228ad33b4a",
-      "size": 1796571
+      "sha256": "8ed075385280ce84468576fd3ac053df06506bafa6ca4457801d275040e752dd",
+      "size": 1796279
     },
     "project.zip": {
-      "sha256": "5a4efe5e9fba39727787aef3d109d8ea356c5ca88eb2c854dabd9caa1e796370",
-      "size": 3920375
+      "sha256": "76a55df5679f98da080656193089efbe14b5eb9a5374638a43123b7e48ef8251",
+      "size": 3923795
     },
     "Test76.watchface.json": {
-      "sha256": "285aa605f76b65cbcb1fb3c2ba06c7cce5e3cd47d5f10bbf2c580b7b1031f584",
-      "size": 4825369
+      "sha256": "66c0a1d49dae3efe4fe9ac5516eaacc7decf36b1e7d06266d14a429662566cf1",
+      "size": 4823959
     },
     "Test76-watch.png": {
-      "sha256": "fb39e34391b2cf07c26edfa9648ab56273bb3824e2fe16c6d14339e9d33af8cc",
-      "size": 400069
+      "sha256": "54751a3bf48230ba1512072da78a70e1aff99e50bedc5f2c6b269bc42549e4a4",
+      "size": 397415
     },
     "Test76-watch-200.png": {
-      "sha256": "de3a18fbfe3a47d19979f5954517b4066f673c83b30ca9a3fd085e8ef516aa0e",
-      "size": 38899
+      "sha256": "fcf5d24b790a79ccb89683c76b6d646c60817c5029bec40e77d69ce1be24c4a8",
+      "size": 38295
     },
     "Test76-aod.png": {
       "sha256": "1e6d4b429000de16ad08cc312588c7ec1c975e97812ebfceaba5de18005b1950",
       "size": 309327
     },
     "Test76-tap-zones.png": {
-      "sha256": "bc66613b8eddf3e06d4f2253b77ecb55c63df086f375a83d6881cc721e268fe2",
-      "size": 1117870
+      "sha256": "aad10d9f0c5313f2a7ad6ead6b8e2f693a12a6920953621632c3ffe70c136b94",
+      "size": 1116167
     },
     "Test76-watch-qr.png": {
-      "sha256": "57c5676d0cc2822e0ea0da1d8cd4e513d84e56d0d01c2f31a5e824f82a3c323d",
-      "size": 1374772
+      "sha256": "3162fa5536a84bc83324b3a4ede4cf4078fba8ad31d0ff32d2fea77f48ba550f",
+      "size": 1372774
     }
   }
 }
