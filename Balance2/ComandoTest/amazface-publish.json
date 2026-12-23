@@ -5,47 +5,47 @@
   "name": "ComandoTest",
   "slug": "ComandoTest",
   "version": "1.0.0",
-  "publishedAt": "2026-12-23T18:32:01.717Z",
+  "publishedAt": "2026-12-23T18:39:24.166Z",
   "files": {
     "ComandoTest.zpk": {
-      "sha256": "fc76367391a3b66e21a6e8593722bf6072a6737f05835de338984c2e96b1731c",
-      "size": 370619
+      "sha256": "21291d269c90912e502b11a7a4981c3b5554b04b6209e0c44c29417901326910",
+      "size": 344201
     },
     "device.zip": {
-      "sha256": "cc6529c1c34b85bdf77908ce44d21c132381ddbaf921a0794e313501d60995f0",
-      "size": 387389
+      "sha256": "990e5464de2c6e138741a3590304dcac33c045df76e86ffae2fcd04f8fe9ecba",
+      "size": 360990
     },
     "project.zip": {
-      "sha256": "2ddb6d1877b134787724705a65c8e8574e7c28bb6aa3996fed568d57bb5492f4",
-      "size": 1714777
+      "sha256": "fc18f3e6c52a8761c7d260ff4df7bfc827dd858da77263cf8c3f20296797307c",
+      "size": 1644417
     },
     "ComandoTest.watchface.json": {
-      "sha256": "2447266a398ba8fda7bee148b89b10ea2408b09c76ac75a1dc2e72626f6ed870",
-      "size": 5660956
+      "sha256": "6ec84e8a274b4389ba765c5b750c929c2c2088ba5e0725a1784d0d772a4945d2",
+      "size": 3033514
     },
     "ComandoTest-watch.png": {
-      "sha256": "a52d7b5bdd6ea16de3d0aaad23aec75efe40384142885f44b9757d50b0bd9cd3",
-      "size": 780417
+      "sha256": "fd0a51cf3e57de32e5c3d0f50c789a631d26b2c289158dde61e378fde2c45b8b",
+      "size": 786856
     },
     "ComandoTest-watch-200.png": {
-      "sha256": "8f4cf585bd66529c687f483f2b9d7364a881a37644a9c8b1f2b44a3824b303a1",
-      "size": 49410
+      "sha256": "99133d7b3faca7bf64c65da99e9560378af63b5253f880bb583eac1c43355bdb",
+      "size": 49628
     },
     "ComandoTest-night.png": {
-      "sha256": "bacb1dbd17f1ebb69d996a6a9506a399f2e8a341c8b6a538b643cd9197f46363",
-      "size": 524243
+      "sha256": "78b2651a4b5758ce088d4a50fd3908fcab1a810978cfcf90f0669a70d21cd6ce",
+      "size": 786112
     },
     "ComandoTest-aod.png": {
-      "sha256": "7553cf46c5811277108ed51c41ded1ea5c7094b88a9aabf8de389e3f7f05f599",
-      "size": 309473
+      "sha256": "3e1b57b3e786207c3ed08df156548f4186ef67d1e2c4b0a3361bf2869229951a",
+      "size": 309688
     },
     "ComandoTest-tap-zones.png": {
-      "sha256": "04001f7157de857d51024b612bff0311bf85c0948502a8f372347ff80a329cad",
-      "size": 1577208
+      "sha256": "d0f975155bb0f1241976981fcf7604b63470be576a5a2fb9da0fa5a91b72bfce",
+      "size": 1585342
     },
     "ComandoTest-watch-qr.png": {
-      "sha256": "1b68ff90a1fca9c85e416b0a696cf26774256dd194ee4e54405e92e8d42ce6be",
-      "size": 1651010
+      "sha256": "24582a7d15f0402af3d8038125f20a767b7bf2ec6cf1dbb5074080cebc2c4678",
+      "size": 1657070
     }
   }
 }
