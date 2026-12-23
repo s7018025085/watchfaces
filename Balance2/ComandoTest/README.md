@@ -17,7 +17,7 @@
 ![Зоны нажатия](ComandoTest-tap-zones.png)
 
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-12-23T18:39:24.166Z
+- **Опубликовано:** 2026-12-23T18:43:55.497Z
 - **Установочный пакет:** [ComandoTest.zpk](https://raw.githubusercontent.com/s7018025085/watchfaces/main/Balance2/ComandoTest/ComandoTest.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/s7018025085/watchfaces/main/Balance2/ComandoTest/ComandoTest.zpk`
 
