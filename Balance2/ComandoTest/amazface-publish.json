@@ -1,0 +1,51 @@
+{
+  "generator": "AmazFace",
+  "schema": 1,
+  "appId": "1143093",
+  "name": "ComandoTest",
+  "slug": "ComandoTest",
+  "version": "1.0.0",
+  "publishedAt": "2026-12-23T17:23:18.850Z",
+  "files": {
+    "ComandoTest.zpk": {
+      "sha256": "ed95097ee478b1131fb3a51fdee9bf947b3b9a4c2533343ced5d8d7380c6051c",
+      "size": 356831
+    },
+    "device.zip": {
+      "sha256": "f5b12239f1aef826b999c2cac64abe7f5175040b2bd81e425db5a2e4953baf1c",
+      "size": 372770
+    },
+    "project.zip": {
+      "sha256": "ca5433e0f1789ac92ed39ebc116cace316d12b263fbff21f6ab5fc2f2b679d54",
+      "size": 1633546
+    },
+    "ComandoTest.watchface.json": {
+      "sha256": "d7f356c441cf44daf35347241bb9760f4be5340c803be02e7fb3edffb1b98ef2",
+      "size": 5564222
+    },
+    "ComandoTest-watch.png": {
+      "sha256": "4c38c8bd00454cd7c73cca5fc2b7f8b2140b135f2902e38fa6b394214fd1e26d",
+      "size": 786187
+    },
+    "ComandoTest-watch-200.png": {
+      "sha256": "94f74f69d57fe274a75b3a68d01f58abc4f69770d078310f2d8a9a8aff5dd218",
+      "size": 50232
+    },
+    "ComandoTest-night.png": {
+      "sha256": "e6aad4e057294f40ff3984287d3c8e4665071705845ec19c0587644c54634ed3",
+      "size": 525445
+    },
+    "ComandoTest-aod.png": {
+      "sha256": "7553cf46c5811277108ed51c41ded1ea5c7094b88a9aabf8de389e3f7f05f599",
+      "size": 309473
+    },
+    "ComandoTest-tap-zones.png": {
+      "sha256": "4ed482bdfa98565c66cbfbc3c685546e2be372f6eae91c934013e01fb8011a12",
+      "size": 1496998
+    },
+    "ComandoTest-watch-qr.png": {
+      "sha256": "e4988cef1ae4635d932b958350c4b90710916a82570ccb51bae5a7a461a834c4",
+      "size": 1655940
+    }
+  }
+}
