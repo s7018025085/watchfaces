@@ -5,27 +5,27 @@
   "name": "Test76",
   "slug": "Test76",
   "version": "1.0.0",
-  "publishedAt": "2026-12-24T16:36:42.373Z",
+  "publishedAt": "2026-12-24T16:51:54.254Z",
   "files": {
     "Test76.zpk": {
-      "sha256": "9f6364e66e770d724aae23bfd9ac609b60436e3608e9afd526c8a402b3de4793",
-      "size": 1786969
+      "sha256": "21ad3355f39ab340a4c76fadb4b6548f997eb3060ab8efeb94319ca04428930f",
+      "size": 1786984
     },
     "device.zip": {
-      "sha256": "acfdae43641ce8384620f7dd840453b5cc54c1ce49b476c570fc865032f7ef47",
-      "size": 1853009
+      "sha256": "056f15f946b4dd02bf1207c9599fdcce71a8eee0e7d8bf259f096dd85d34e0f4",
+      "size": 1853010
     },
     "project.zip": {
-      "sha256": "7e4c2a57623dc66d6169daaa7e09adaae4bbf2e029dcb1167b45ad1a509c4e74",
-      "size": 4114356
+      "sha256": "7710a83fb90d3c9310d22142e698cc9c49be7d38fff8d5c6b2830e09c299a899",
+      "size": 4114359
     },
     "Test76.watchface.json": {
-      "sha256": "d0775c584d525f21b15bd2df9f4d6bec86d08f882951c5b8997aa51a77da65f1",
-      "size": 4993557
+      "sha256": "22c422dcf25c38c951da86c3bab863ab783d8fa32683406512b97a52f66df9e4",
+      "size": 4993559
     },
     "Test76-watch.png": {
-      "sha256": "979d15194339dabcfb8b43ec19837dc8f9183a2a65ce38dcf6992ca66d37c9b1",
-      "size": 430190
+      "sha256": "cf7e8afde3a4ebc40c39f112ad152c706cea55bb5c5064aee6f9ab1579749e9e",
+      "size": 430319
     },
     "Test76-watch-200.png": {
       "sha256": "a6dd8001e9d561b5e521865c0f417a430f73d6e2fbc2232afe1a10da86ec26bb",
@@ -36,12 +36,12 @@
       "size": 309173
     },
     "Test76-tap-zones.png": {
-      "sha256": "7ab4c9e75f5277d542fb5a3929b372856c1e8c400655774501d47639c6ef513e",
-      "size": 1180538
+      "sha256": "1ea140e9a5c103e644f47e9230190ea760b8d842ec5dfeff8735a7f7babdf3a1",
+      "size": 1180404
     },
     "Test76-watch-qr.png": {
-      "sha256": "bf3776d412e21db1dfebf1fd649abd4ee9f79466e946b303e1bb48826b4dd4e3",
-      "size": 1290532
+      "sha256": "3dca08f7164bf1ba455653d078d1558c640c4445990ca0a89328ec1e40728b66",
+      "size": 1290856
     }
   }
 }
