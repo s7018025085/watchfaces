@@ -5,23 +5,23 @@
   "name": "Probe Service",
   "slug": "Probe_Service",
   "version": "1.0.0",
-  "publishedAt": "2026-12-25T06:01:21.355Z",
+  "publishedAt": "2026-12-25T06:27:17.066Z",
   "files": {
     "Probe_Service.zpk": {
-      "sha256": "a91957a2c28dc312415f124b958b850b6ca6885a7efbfe1c3c9c5272d6b467e8",
-      "size": 11045
+      "sha256": "639bc94041fd7fbdc40d4b17beb4b79f3eb79732f8f088db07ca54bd3d178f8e",
+      "size": 11039
     },
     "device.zip": {
-      "sha256": "7118256afbad9445ab1a09847761c8a3187b791369931297daf1639dad1b4737",
-      "size": 22685
+      "sha256": "b69c183189f5a831bb3efe7ef80e547aab9fa89725f99fd80bfb9555e00c145a",
+      "size": 22682
     },
     "project.zip": {
-      "sha256": "dc87b5de02c40b6c9d309960befaef34bc8c709c37511f9b3e84cf41c118d408",
-      "size": 94770
+      "sha256": "eadeda398b027f97e8812a2cdb294d7708b1775a1d42e1853fdaf717d5959129",
+      "size": 94767
     },
     "Probe_Service.watchface.json": {
-      "sha256": "6f0e1cf11d5e84aa6ba5aee32932ef93677a7e078d2425db8b1c2e941155e40e",
-      "size": 21359
+      "sha256": "0710de20a4d08cd549519c3be1d8f7f7034d21663f41c5b469cc02568fcddaee",
+      "size": 21357
     },
     "Probe_Service-watch.png": {
       "sha256": "17e0fad4dff301ddd84e7c8c6d990626dcdb09b0e8bd5dc2e1b47789a8d412ee",
