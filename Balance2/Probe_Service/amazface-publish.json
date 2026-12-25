@@ -5,39 +5,39 @@
   "name": "Probe Service",
   "slug": "Probe_Service",
   "version": "1.0.0",
-  "publishedAt": "2026-12-25T06:46:40.546Z",
+  "publishedAt": "2026-12-25T06:54:12.555Z",
   "files": {
     "Probe_Service.zpk": {
-      "sha256": "2f1b9d33b0eb7dd81a6211c6690b9d935d230162eebb48f08e13f0644f155f01",
-      "size": 12079
+      "sha256": "ffb03fd88d692cd12f49a63fd3977e24f30c3e33ef69902dfacc5c8d57c41ec9",
+      "size": 13510
     },
     "device.zip": {
-      "sha256": "6953ca51bc881aaa89878e5bd43eac10af49e3f7e09bf661021dbed27aa08312",
-      "size": 23628
+      "sha256": "a239fcc10d3c31b8c674b3d753968d29b0d2c08f7fef975626baa52e5faa0e41",
+      "size": 26991
     },
     "project.zip": {
-      "sha256": "b483cb1423e1920b87f867d4a80cd437c1f878a608eb9167f430311d107f3e22",
-      "size": 97331
+      "sha256": "951a69601e704ea6f9aad1386e97c223c8a3aa4fa31bb756c35dac6bd47157f9",
+      "size": 116275
     },
     "Probe_Service.watchface.json": {
-      "sha256": "3ecc4ba0ad6ebc7dbac5176e4a5d211a1e560aff224da00cfcda1bb7ed6474d6",
-      "size": 21437
+      "sha256": "0ffc5848e67ccaba400c23f4055c92c551356ca12626b6999984aba0a386a786",
+      "size": 27397
     },
     "Probe_Service-watch.png": {
-      "sha256": "847bdcb5c320f3bff3e660da3d7f5029a70b6bc0f5a63b4ecd798de7689abfa4",
-      "size": 305215
+      "sha256": "0fe02362bad91b5fc2cdd4f6b3454294d044ee0624fb66d56bac91bdba6394b1",
+      "size": 311904
     },
     "Probe_Service-watch-200.png": {
-      "sha256": "2b1ce41e1ad3d833e193f10b1a7e69919d2d0da13b7935895fed207a02e31751",
-      "size": 27226
+      "sha256": "661aebeaf0a7985c41ee86b4cf354897b9fe384bf6d553f82a16a429f209ccb1",
+      "size": 27897
     },
     "Probe_Service-aod.png": {
       "sha256": "f4a73a3fbb6f8289ddb427081dd6720690e96634fb1f4b1eef47ebfc69366eab",
       "size": 293398
     },
     "Probe_Service-watch-qr.png": {
-      "sha256": "d6b7209119e0a4fce4d65a0fa5e2b00738d8e883bbc6cfca0460100bd7cb4e77",
-      "size": 1258712
+      "sha256": "8f6300ff40c76b5bb86a7c925075edbde081ca15c6dedf06442f73b6acb315bc",
+      "size": 1268440
     }
   }
 }
