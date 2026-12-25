@@ -1,0 +1,43 @@
+{
+  "generator": "AmazFace",
+  "schema": 1,
+  "appId": "1000102",
+  "name": "Probe Service",
+  "slug": "Probe_Service",
+  "version": "1.0.0",
+  "publishedAt": "2026-12-25T05:58:57.479Z",
+  "files": {
+    "Probe_Service.zpk": {
+      "sha256": "f5c0294053aa742676efb99983796cd483167411531bc2db4199ed244229b1a4",
+      "size": 7220
+    },
+    "device.zip": {
+      "sha256": "5ad91a6c736c89c4d77da2547aab82831224fc3aebeae34813a5c367fac6a89f",
+      "size": 15166
+    },
+    "project.zip": {
+      "sha256": "4a48d2e3ce40d6422684992507a993b1934644155b2e2b0d6b0a78f43e47b7db",
+      "size": 63175
+    },
+    "Probe_Service.watchface.json": {
+      "sha256": "02bfe6641216a2779176aca9bf99aabcfdcd98389b785c2e8854950aad5f7060",
+      "size": 13379
+    },
+    "Probe_Service-watch.png": {
+      "sha256": "a9543cb9f63e4c31fa65824cdd3423d6902d0595360fefb96d3e0e609e5b9bb1",
+      "size": 294721
+    },
+    "Probe_Service-watch-200.png": {
+      "sha256": "7a76d71bb282bb5e17fd860a7d312d8f054257170a068b541149078bb8af14b7",
+      "size": 24504
+    },
+    "Probe_Service-aod.png": {
+      "sha256": "f4a73a3fbb6f8289ddb427081dd6720690e96634fb1f4b1eef47ebfc69366eab",
+      "size": 293398
+    },
+    "Probe_Service-watch-qr.png": {
+      "sha256": "29830c34e071843bd8de127d9cd8e697a882f2e760a5b3e84ee9de6504c04813",
+      "size": 1240583
+    }
+  }
+}
